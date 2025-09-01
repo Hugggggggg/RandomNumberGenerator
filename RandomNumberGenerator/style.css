@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+    font-family: Verdana;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+#roll{
+    border-radius: 2rem;
+    color: white;
+    background-color: hsl(224, 45%, 44%);
+    padding: 1rem;
+    margin-top: 10px;
+}
+
+#roll:hover{
+    background-color: hsl(224, 45%, 55%);
+}
+
+#roll:active{
+    background-color: aqua;
+}
+
+#numberLabel{
+    font-size: 5rem;
+    display: block;
+}
+
+#input label{
+    margin-left: 5px;
+}
+
+#input input{
+    width: 70px;
+}
